@@ -54,7 +54,7 @@ Si un dato importa, compruébalo en el código: la documentación puede ir por d
 
 ## Comprobar
 
-`nice -n 19 npx ng build`.
+`nice -n 19 npx ng build --prerender=false`.
 
 ## Antes de dar un cambio por terminado
 

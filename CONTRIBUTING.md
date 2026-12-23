@@ -19,7 +19,7 @@ No se hace push directo a `main` ni a `developer`. GitHub no lo impide en este r
 ## Preparar el entorno
 
 ```bash
-npm ci
+npm install
 npm start
 ```
 
@@ -48,7 +48,7 @@ Si `developer` ha avanzado, tráelo a tu rama con `git merge origin/developer`. 
 
 ## Pruebas y CI
 
-`npx ng build`. Cada PR ejecuta el check `test`: en rojo no se mergea.
+`npx ng build --prerender=false`. Cada PR ejecuta el check `test`: en rojo no se mergea.
 
 Lo que solo se puede probar a mano se apunta en [`docs/planificacion/TAREAS.md`](docs/planificacion/TAREAS.md).
 

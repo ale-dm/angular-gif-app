@@ -4,4 +4,6 @@ Fallos concretos **sin corregir**. Al corregir uno, se borra de aquí y se apunt
 
 **Gravedad:** 🔴 pierde dinero o datos · 🟠 comportamiento incorrecto · 🟢 detalle.
 
-Ninguno apuntado.
+| ID | Error | Área | Gravedad | Falta |
+|---|---|---|---|---|
+| E-01 | `ng build` falla al generar las páginas por adelantado (`Cannot destructure property routes`); con `--prerender=false` compila | Compilación | 🟢 | Revisar `src/main.server.ts` y las versiones de Angular SSR |

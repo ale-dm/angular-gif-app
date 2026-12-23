@@ -4,4 +4,6 @@ Lo que **funciona pero está mal resuelto** o puede dar problemas. Los fallos va
 
 **Prioridad:** 🔴 alta · 🟠 media · 🟢 baja. **Esfuerzo:** S, M o L.
 
-Ninguna apuntada.
+| ID | Qué | Área | Prioridad | Esfuerzo |
+|---|---|---|---|---|
+| DT-01 | `package-lock.json` no cuadra con `package.json`: `npm ci` falla y hay que usar `npm install` | Dependencias | 🟢 | S |
